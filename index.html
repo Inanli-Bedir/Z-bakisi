@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="navigation.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -19,7 +20,7 @@
   <header class="header">
     <a class="brand" href="#top" aria-label="Z Bakış ana sayfa"><img src="assets/logo.jpeg" alt="" width="42" height="42"><span>Z Bakış<span class="brand-dot">.</span></span></a>
     <nav id="main-nav" class="navigation" aria-label="Ana menü">
-      <a href="#nedir">Z Bakış nedir?</a><a href="#alanlar">Sanat alanları</a><a href="#agac">Meyve ağacı</a><a href="#ekip">Ekibimiz</a>
+      <a href="z-bakis-nedir.html">Z Bakış nedir?</a><a href="#alanlar">Sanat alanları</a><a href="#agac">Meyve ağacı</a><a href="#ekip">Ekibimiz</a>
       <a class="button button-small" href="https://www.zbakis.com.tr/aramizakatil.html" target="_blank" rel="noopener noreferrer">Aramıza katıl</a>
     </nav>
     <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
@@ -30,7 +31,7 @@
         <p class="eyebrow"><span class="mini-spark" aria-hidden="true">✳</span> BAĞIMSIZ SANAT TOPLULUĞU</p>
         <h1 id="hero-title">Bir neslin<br> yepyeni<br> <em>bakışı.</em></h1>
         <p class="hero-description">Sanata, düşünceye ve geleceğe.<br> Farklı seslerin aynı hayalde buluştuğu yerde,<br class="desktop-break"> senin bakışına da yer var.</p>
-        <div class="hero-actions"><a class="button" href="https://www.zbakis.com.tr/aramizakatil.html" target="_blank" rel="noopener noreferrer">Sen de aramıza katıl</a><a class="text-link" href="#nedir">Bizi keşfet <span class="plus" aria-hidden="true">+</span></a></div>
+        <div class="hero-actions"><a class="button" href="https://www.zbakis.com.tr/aramizakatil.html" target="_blank" rel="noopener noreferrer">Sen de aramıza katıl</a><a class="text-link" href="z-bakis-nedir.html">Bizi keşfet <span class="plus" aria-hidden="true">+</span></a></div>
         <div class="hero-note"><span class="line-drawing" aria-hidden="true">✺</span><p>Kendi sesini bul.<br> <strong>Birlikte daha fazlasını üret.</strong></p></div>
       </div>
       <figure class="hero-art">
@@ -41,9 +42,9 @@
     </section>
     <div class="discipline-strip" aria-label="Sanat alanlarımız"><div><span>Edebiyat</span><b aria-hidden="true">✳</b><span>Görsel sanatlar</span><b aria-hidden="true">✳</b><span>Müzik</span><b aria-hidden="true">✳</b><span>Sahne sanatları</span><b aria-hidden="true">✳</b><span>Birlikte üretim</span></div></div>
 
-    <section class="about section container" id="nedir" aria-labelledby="about-title">
-      <div><p class="eyebrow">BİZİ TANI</p><h2 id="about-title">Bir topluluktan<br> <em>çok daha fazlası.</em></h2><div class="about-scribble" aria-hidden="true"><svg viewBox="0 0 230 100" fill="none"><path d="M4 54C50 7 211 5 219 41S64 94 31 62s68-51 138-33" stroke="currentColor" stroke-width="2"/><path d="m174 15-5 14 15 2" stroke="currentColor" stroke-width="2"/></svg><span>aynı hayale inananlar.</span></div></div>
-      <div class="about-content"><p class="lead">Z Bakış; düşünen, üreten ve paylaşan gençlerin bağımsız sanat ve edebiyat yolculuğu.</p><p>Bir şiirin derinliği, bir fotoğrafın sessizliği, bir melodinin açtığı kapı… Sanatın her hâlini aynı çatı altında buluşturuyoruz. Burada her özgün ses, ortak hikâyemize yeni bir renk katıyor.</p><p>Birlikte öğreniyor, birbirimizden ilham alıyor ve kendi ifademizi keşfediyoruz. Küçük bir fikirle başlayan yolculuğun, kalıcı bir ize dönüşebileceğine inanıyoruz.</p><a class="text-link" href="#yolculuk">Yolculuğumuza göz at <span class="plus" aria-hidden="true">+</span></a></div>
+    <section class="about-teaser section container" id="nedir" aria-labelledby="about-title">
+      <div class="teaser-art" aria-hidden="true"><div class="teaser-disc"></div><span class="teaser-letter">Z</span><span class="teaser-orbit">SANATLA KÖK SALARIZ</span><span class="teaser-sticker">aynı hayal,<br> binbir bakış.</span><span class="teaser-flower">✳</span></div>
+      <div class="teaser-copy"><p class="eyebrow">BİZİ TANI · Z BAKIŞ</p><h2 id="about-title">Bir araya gelince<br><em>başka bir dünya.</em></h2><p class="teaser-lead">Bir şiirle, bir renkle, bir melodiyle.<br>Kendi sesini arayanların buluştuğu yerdeyiz.</p><p>Farklı disiplinlerden gelen gençler olarak aynı hayalin etrafında buluşuyoruz: birlikte üretmek, paylaşmak ve sanatla büyümek.</p><a class="button" href="z-bakis-nedir.html">Z Bakış’ı yakından tanı</a><div class="teaser-bottom"><span>Özgün sesler.</span><span>Ortak hayaller.</span><span>Birlikte üretim.</span></div></div>
     </section>
 
     <section class="fields section" id="alanlar" aria-labelledby="fields-title"><div class="container">
@@ -68,6 +69,6 @@
 
     <section class="join-section" id="iletisim" aria-labelledby="join-title"><div class="container join-inner"><div><p class="eyebrow">BU HİKÂYEDE SANA DA YER VAR</p><h2 id="join-title">Bakışın bize<br> <em>iyi gelir.</em></h2></div><div class="join-copy"><p>İçinde anlatılmayı bekleyen bir hikâye,<br> paylaşılmayı bekleyen bir fikir varsa,<br> gel, birlikte büyütelim.</p><a class="button button-light" href="https://www.zbakis.com.tr/aramizakatil.html" target="_blank" rel="noopener noreferrer">Z Bakış’a katıl</a><a class="join-instagram" href="https://www.instagram.com/z.bakis_/" target="_blank" rel="noopener noreferrer">Ya da Instagram’da merhaba de</a></div><span class="join-flower" aria-hidden="true">✳</span></div></section>
   </main>
-  <footer class="footer container"><div class="footer-top"><a class="brand" href="#top"><span>Z Bakış<span class="brand-dot">.</span></span></a><p>Gençliğin sözü,<br> geleceğin özü.</p><nav aria-label="Alt menü"><a href="#nedir">Bizi tanı</a><a href="#agac">Meyve ağacı</a><a href="#yolculuk">Yolculuk</a><a href="https://www.instagram.com/z.bakis_/" target="_blank" rel="noopener noreferrer">Instagram</a></nav></div><div class="footer-bottom"><span>© <span id="year">2026</span> Z Bakış. Tüm hakları saklıdır.</span><span>Sanatla kök salarız.</span></div></footer>
+  <footer class="footer container"><div class="footer-top"><a class="brand" href="#top"><span>Z Bakış<span class="brand-dot">.</span></span></a><p>Gençliğin sözü,<br> geleceğin özü.</p><nav aria-label="Alt menü"><a href="z-bakis-nedir.html">Bizi tanı</a><a href="#agac">Meyve ağacı</a><a href="#yolculuk">Yolculuk</a><a href="https://www.instagram.com/z.bakis_/" target="_blank" rel="noopener noreferrer">Instagram</a></nav></div><div class="footer-bottom"><span>© <span id="year">2026</span> Z Bakış. Tüm hakları saklıdır.</span><span>Sanatla kök salarız.</span></div></footer>
 </body>
 </html>

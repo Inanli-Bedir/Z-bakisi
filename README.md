@@ -8,6 +8,7 @@ Z Bakış sanat topluluğu için hazırlanan mobil uyumlu ilk tasarım.
 - Dört sanat alanı arasında geçiş yapan sekmeler.
 - Etkileşimli meyve ağacı ve açılabilir ekip listesi.
 - Mobil menü ve klavye desteği.
+- Ana sayfada görsel tanıtım bölümü ve ayrı `z-bakis-nedir.html` hakkımızda sayfası.
 
 ## Docker ile çalıştırma
 

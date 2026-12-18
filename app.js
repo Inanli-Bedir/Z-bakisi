@@ -1,21 +1,3 @@
-const menuButton = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('.navigation');
-function closeMenu() {
-  menuButton.setAttribute('aria-expanded', 'false');
-  menuButton.setAttribute('aria-label', 'Menüyü aç');
-  navigation.classList.remove('is-open');
-}
-menuButton.addEventListener('click', () => {
-  const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-  menuButton.setAttribute('aria-expanded', String(!isOpen));
-  menuButton.setAttribute('aria-label', isOpen ? 'Menüyü aç' : 'Menüyü kapat');
-  navigation.classList.toggle('is-open', !isOpen);
-});
-navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
-document.addEventListener('click', event => { if (!event.target.closest('.header')) closeMenu(); });
-window.matchMedia('(min-width: 641px)').addEventListener('change', closeMenu);
-
 const fields = {
   literature: { word: 'kelime.', symbol: '“', label: 'BİR KELİMEYLE BAŞLAR HER ŞEY.', kicker: 'KELİMELERİN AÇTIĞI YER', title: 'Anlatacak bir<br> hikâyen var.', description: 'Şiir, öykü, deneme ya da henüz adını koymadığın bir metin. Kelimelerle kendi dünyanı kurarken, seninle aynı heyecanı paylaşan kalemlerle tanış.', tags: ['Şiir', 'Öykü', 'Deneme', 'Yazarlık'] },
   visual: { word: 'renk.', symbol: '✳', label: 'HER RENK, BAŞKA BİR İHTİMAL.', kicker: 'BAKIŞINI GÖRÜNÜR KIL', title: 'Dünyanı kendi<br> renklerinle anlat.', description: 'Bir fırça darbesi, bir fotoğraf karesi, biçim alan bir parça kil. Görsel sanatların farklı dillerinde kendini ifade et, yeni bakışlarla ilhamını büyüt.', tags: ['Resim', 'Fotoğraf', 'Seramik', 'Tasarım'] },
@@ -85,4 +67,3 @@ members.forEach(member => {
   });
   fruitContainer.append(button);
 });
-document.getElementById('year').textContent = new Date().getFullYear();

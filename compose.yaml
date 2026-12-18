@@ -8,6 +8,8 @@ services:
       - ./style.css:/usr/share/nginx/html/style.css:ro
       - ./app.js:/usr/share/nginx/html/app.js:ro
       - ./assets:/usr/share/nginx/html/assets:ro
+      - ./z-bakis-nedir.html:/usr/share/nginx/html/z-bakis-nedir.html:ro
+      - ./navigation.js:/usr/share/nginx/html/navigation.js:ro
     healthcheck:
       test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
       interval: 10s
