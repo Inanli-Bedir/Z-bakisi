@@ -10,6 +10,11 @@ services:
       - ./assets:/usr/share/nginx/html/assets:ro
       - ./z-bakis-nedir.html:/usr/share/nginx/html/z-bakis-nedir.html:ro
       - ./navigation.js:/usr/share/nginx/html/navigation.js:ro
+      - ./vizyon-ve-degerler.html:/usr/share/nginx/html/vizyon-ve-degerler.html:ro
+      - ./vizyon-ve-degerler.js:/usr/share/nginx/html/vizyon-ve-degerler.js:ro
+      - ./ekibimiz.html:/usr/share/nginx/html/ekibimiz.html:ro
+      - ./aramizakatil.html:/usr/share/nginx/html/aramizakatil.html:ro
+      - ./aramizakatil.js:/usr/share/nginx/html/aramizakatil.js:ro
     healthcheck:
       test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
       interval: 10s

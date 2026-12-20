@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#162d36">
+  <meta name="description" content="Z Bakış sanat ve edebiyat topluluğuna başvuru formu. Sesini duyurmak, birlikte üretmek için aramıza katıl.">
+  <meta property="og:title" content="Aramıza Katıl — Z Bakış">
+  <meta property="og:description" content="Gençliğin sözü, geleceğin özü. Z Bakış başvuru formu.">
+  <meta property="og:type" content="website">
+  <title>Aramıza Katıl — Z Bakış</title>
+  <link rel="icon" href="assets/logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261220-menu">
+  <script src="navigation.js" defer></script>
+  <script src="aramizakatil.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+  <div class="topline"><span>GENÇLİĞİN SÖZÜ, GELECEĞİN ÖZÜ.</span><a href="https://www.instagram.com/z.bakis_/" target="_blank" rel="noopener noreferrer">Instagram’da buluşalım</a></div>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="Z Bakış ana sayfa"><img src="assets/logo.jpeg" alt="" width="42" height="42"><span>Z Bakış<span class="brand-dot">.</span></span></a>
+    <nav id="main-nav" class="navigation" aria-label="Ana menü">
+      <a href="z-bakis-nedir.html">Z Bakış nedir?</a><a href="vizyon-ve-degerler.html">Vizyon ve Değerler</a><a href="ekibimiz.html">Ekibimiz</a>
+      <a class="button button-small" href="aramizakatil.html" aria-current="page">Aramıza katıl</a>
+    </nav>
+    <div class="ak-progress" role="progressbar" aria-label="Form ilerlemesi" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="barWrap"><div id="bar"></div></div>
+    <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+  </header>
+  <main id="main" class="ak">
+    <section class="ak-hero" aria-labelledby="ak-title">
+      <img class="ak-hero-art" src="assets/basvuru-masa.webp" width="988" height="406" alt="" aria-hidden="true" decoding="async">
+      <div class="container ak-hero-inner">
+        <p class="eyebrow ak-eyebrow">Z Bakış · Başvuru Formu</p>
+        <h1 id="ak-title">Aramıza Katıl</h1>
+        <p class="ak-intro">Aşağıdaki soruları içtenlikle cevapla. Doğru ya da yanlış yok; senin sesini, bakışını ve kaleminin tadını merak ediyoruz.</p>
+        <p class="ak-autosave">Yazdıkların bu cihazda otomatik kaydedilir, sayfayı kapatsan da kaybolmaz.</p>
+      </div>
+    </section>
+
+    <form id="applyForm" class="ak-form" novalidate autocomplete="on">
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+      <div class="container ak-questions">
+        <fieldset class="q" data-q="1">
+          <legend class="visually-hidden">Soru 1</legend>
+          <span class="ak-num" aria-hidden="true">01</span>
+          <div class="ak-body">
+            <h2>Adın, soyadın, yaşın, hangi şehirde yaşadığın ve kısaca kendin</h2><p class="ak-help">Kendini birkaç cümleyle nasıl tanımlarsın?</p>
+            <div class="ak-grid">
+              <div><label class="lbl" for="f-ad">Adın</label><input class="field" id="f-ad" name="1 · Ad" type="text" autocomplete="given-name" required></div>
+              <div><label class="lbl" for="f-soyad">Soyadın</label><input class="field" id="f-soyad" name="1 · Soyad" type="text" autocomplete="family-name" required></div>
+              <div><label class="lbl" for="f-yas">Yaşın</label><input class="field" id="f-yas" name="1 · Yaş" type="number" inputmode="numeric" min="10" max="99" required></div>
+              <div><label class="lbl" for="f-sehir">Yaşadığın şehir</label><input class="field" id="f-sehir" name="1 · Şehir" type="text" autocomplete="address-level2" required></div>
+              <div class="ak-span"><label class="lbl" for="f-iletisim">Sana ulaşabileceğimiz WhatsApp numarası veya e-posta</label><input class="field" id="f-iletisim" name="1 · İletişim" type="text" autocomplete="email" placeholder="05xx xxx xx xx veya ornek@mail.com" required></div>
+              <div class="ak-span"><label class="lbl" for="f-kendin">Kısaca kendin</label><textarea class="field" id="f-kendin" name="1 · Kısaca kendim" rows="4" required></textarea></div>
+            </div>
+            <p class="qerr" role="alert">Lütfen bu sorudaki tüm alanları doldur.</p>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="2">
+          <legend class="visually-hidden">Soru 2</legend>
+          <span class="ak-num" aria-hidden="true">02</span>
+          <div class="ak-body">
+            <h2>Edebiyatla ilk bağın nasıl kuruldu ve yazmak senin için ne ifade ediyor?</h2><p class="ak-help">Yazarlık senin için bir hobi mi, bir hayal mi, yoksa geleceğe yönelik bir hedef mi?</p>
+            <textarea class="field" name="2 · Edebiyatla bağım ve yazmanın anlamı" rows="6" aria-label="Soru 2 cevabı" required></textarea>
+            <p class="qerr" role="alert">Lütfen bu soruyu cevapla.</p>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="3">
+          <legend class="visually-hidden">Soru 3</legend>
+          <span class="ak-num" aria-hidden="true">03</span>
+          <div class="ak-body">
+            <h2>Hangi edebî türlere ilgi duyuyorsun?</h2><p class="ak-help">Birden fazla seçebilirsin.</p>
+            <div class="ak-choices">
+              <label class="ak-check"><input type="checkbox" name="3 · Edebî türler" value="Şiir"><span>Şiir</span></label>
+              <label class="ak-check"><input type="checkbox" name="3 · Edebî türler" value="Öykü"><span>Öykü</span></label>
+              <label class="ak-check"><input type="checkbox" name="3 · Edebî türler" value="Roman"><span>Roman</span></label>
+              <label class="ak-check"><input type="checkbox" name="3 · Edebî türler" value="Deneme"><span>Deneme</span></label>
+              <label class="ak-check"><input type="checkbox" name="3 · Edebî türler" value="Makale"><span>Makale</span></label>
+              <label class="ak-check"><input type="checkbox" name="3 · Edebî türler" value="Günlük / Anı"><span>Günlük / Anı</span></label>
+            </div>
+            <div class="ak-after"><label class="lbl" for="f-tur-diger">Başka bir tür varsa yazabilirsin (isteğe bağlı)</label><input class="field" id="f-tur-diger" name="3 · Diğer türler" type="text" data-optional="1"></div>
+            <p class="qerr" role="alert">Lütfen en az bir tür seç.</p>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="4">
+          <legend class="visually-hidden">Soru 4</legend>
+          <span class="ak-num" aria-hidden="true">04</span>
+          <div class="ak-body">
+            <h2>Z Bakış’a neden katılmak istiyorsun ve projeden, bu topluluktan beklentilerin nelerdir?</h2>
+            <textarea class="field" name="4 · Neden katılmak istiyor, beklentileri" rows="6" aria-label="Soru 4 cevabı" required></textarea>
+            <p class="qerr" role="alert">Lütfen bu soruyu cevapla.</p>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="5">
+          <legend class="visually-hidden">Soru 5</legend>
+          <span class="ak-num" aria-hidden="true">05</span>
+          <div class="ak-body">
+            <h2>Bu ekibe hangi özelliklerin, becerilerin veya fikirlerinle katkı sağlayabilirsin?</h2><p class="ak-help">Hangi alanlarda görev almak istersin? Birden fazla seçebilirsin.</p>
+            <div class="ak-choices">
+              <label class="ak-check"><input type="checkbox" name="5 · Görev almak istediği alanlar" value="Yazı yazmak"><span>Yazı yazmak</span></label>
+              <label class="ak-check"><input type="checkbox" name="5 · Görev almak istediği alanlar" value="Editörlük"><span>Editörlük</span></label>
+              <label class="ak-check"><input type="checkbox" name="5 · Görev almak istediği alanlar" value="Sosyal medya"><span>Sosyal medya</span></label>
+              <label class="ak-check"><input type="checkbox" name="5 · Görev almak istediği alanlar" value="Tasarım ve editleme"><span>Tasarım ve editleme</span></label>
+              <label class="ak-check"><input type="checkbox" name="5 · Görev almak istediği alanlar" value="Organizasyon"><span>Organizasyon</span></label>
+              <label class="ak-check"><input type="checkbox" name="5 · Görev almak istediği alanlar" value="Reklam"><span>Reklam</span></label>
+              <label class="ak-check"><input type="checkbox" name="5 · Görev almak istediği alanlar" value="İletişim"><span>İletişim</span></label>
+              <label class="ak-check"><input type="checkbox" name="5 · Görev almak istediği alanlar" value="Web ve dijital"><span>Web ve dijital</span></label>
+              <label class="ak-check"><input type="checkbox" name="5 · Görev almak istediği alanlar" value="YouTube"><span>YouTube</span></label>
+              <label class="ak-check"><input type="checkbox" name="5 · Görev almak istediği alanlar" value="Müzik"><span>Müzik</span></label>
+            </div>
+            <div class="ak-after"><label class="lbl" for="f-katki">Özelliklerin, becerilerin ve fikirlerin</label><textarea class="field" id="f-katki" name="5 · Katkı, beceri ve fikirleri" rows="5" required></textarea></div>
+            <p class="qerr" role="alert">Lütfen en az bir alan seç ve soruyu cevapla.</p>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="6">
+          <legend class="visually-hidden">Soru 6</legend>
+          <span class="ak-num" aria-hidden="true">06</span>
+          <div class="ak-body">
+            <h2>Z Bakış için haftada ortalama ne kadar zaman ayırabilirsin?</h2>
+            <div class="ak-choices">
+              <label class="ak-check"><input type="radio" name="6 · Haftalık ayırabileceği süre" value="1–2 saat" required><span>1–2 saat</span></label>
+              <label class="ak-check"><input type="radio" name="6 · Haftalık ayırabileceği süre" value="3–5 saat"><span>3–5 saat</span></label>
+              <label class="ak-check"><input type="radio" name="6 · Haftalık ayırabileceği süre" value="6–10 saat"><span>6–10 saat</span></label>
+              <label class="ak-check"><input type="radio" name="6 · Haftalık ayırabileceği süre" value="10 saatten fazla"><span>10 saatten fazla</span></label>
+              <label class="ak-check"><input type="radio" name="6 · Haftalık ayırabileceği süre" value="Haftaya göre değişiyor"><span>Haftaya göre değişiyor</span></label>
+            </div>
+            <div class="ak-after"><label class="lbl" for="f-sure-not">Eklemek istediğin bir not var mı? (isteğe bağlı)</label><input class="field" id="f-sure-not" name="6 · Süre notu" type="text" data-optional="1" placeholder="Örn. sınav dönemlerinde daha az vakit ayırabilirim"></div>
+            <p class="qerr" role="alert">Lütfen bir seçenek işaretle.</p>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="7">
+          <legend class="visually-hidden">Soru 7</legend>
+          <span class="ak-num" aria-hidden="true">07</span>
+          <div class="ak-body">
+            <h2>Yazılarına yapılan eleştirileri nasıl karşılarsın ve başkalarının yazılarına geri bildirim verirken hangi ölçütlere dikkat edersin?</h2>
+            <textarea class="field" name="7 · Eleştiri ve geri bildirim" rows="6" aria-label="Soru 7 cevabı" required></textarea>
+            <p class="qerr" role="alert">Lütfen bu soruyu cevapla.</p>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="8">
+          <legend class="visually-hidden">Soru 8</legend>
+          <span class="ak-num" aria-hidden="true">08</span>
+          <div class="ak-body">
+            <h2>Sence birlikte üretmenin, tek başına üretmekten, yazmaktan farklı olan en güzel ve en zorlayıcı yanları nelerdir?</h2>
+            <textarea class="field" name="8 · Birlikte üretmenin güzel ve zorlayıcı yanları" rows="6" aria-label="Soru 8 cevabı" required></textarea>
+            <p class="qerr" role="alert">Lütfen bu soruyu cevapla.</p>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="9">
+          <legend class="visually-hidden">Soru 9</legend>
+          <span class="ak-num" aria-hidden="true">09</span>
+          <div class="ak-body">
+            <h2>Sence edebiyat insanı gerçeklerden uzaklaştırıyor mu, yoksa gerçeklerle yüzleştiriyor mu?</h2><p class="ak-help">Düşünceni gerekçeleriyle ve dilersen örneklerle açıkla.</p>
+            <textarea class="field" name="9 · Edebiyat ve gerçeklik" rows="8" aria-label="Soru 9 cevabı" required></textarea>
+            <p class="qerr" role="alert">Lütfen bu soruyu cevapla.</p>
+          </div>
+        </fieldset>
+        <fieldset class="q" data-q="10">
+          <legend class="visually-hidden">Soru 10</legend>
+          <span class="ak-num" aria-hidden="true">10</span>
+          <div class="ak-body">
+            <h2>Başlangıç cümlelerinden birini seçerek istediğin tarz ve türde kısa bir metin yaz</h2><p class="ak-help">Şiir, öykü, deneme, düz metin… Tür ve biçim tamamen sana kalmış.</p>
+            <div class="ak-prompts">
+              <label class="opt"><input type="radio" name="10 · Seçilen başlangıç cümlesi" value="Bir gün herkes sustu, fakat kelimeler konuşmaya devam etti." required><span>“Bir gün herkes sustu, fakat kelimeler konuşmaya devam etti.”</span></label>
+              <label class="opt"><input type="radio" name="10 · Seçilen başlangıç cümlesi" value="İnsan bazen en çok, anlatamadığı şeylere benzer."><span>“İnsan bazen en çok, anlatamadığı şeylere benzer.”</span></label>
+              <label class="opt"><input type="radio" name="10 · Seçilen başlangıç cümlesi" value="Ona son kez baktığımda, henüz hiçbir şey bitmemişti."><span>“Ona son kez baktığımda, henüz hiçbir şey bitmemişti.”</span></label>
+              <label class="opt"><input type="radio" name="10 · Seçilen başlangıç cümlesi" value="Bir şehrin hafızası olsaydı, ilk neyi hatırlardı?"><span>“Bir şehrin hafızası olsaydı, ilk neyi hatırlardı?”</span></label>
+              <label class="opt"><input type="radio" name="10 · Seçilen başlangıç cümlesi" value="Bütün yollar bittiğinde, bir dize yürümeye başlar."><span>“Bütün yollar bittiğinde, bir dize yürümeye başlar.”</span></label>
+              <label class="opt"><input type="radio" name="10 · Seçilen başlangıç cümlesi" value="Kapanan kapıların ardında, eksik kalan bir melodi var."><span>“Kapanan kapıların ardında, eksik kalan bir melodi var.”</span></label>
+            </div>
+            <div class="ak-after"><label class="lbl" for="f-metin">Metnin</label><textarea class="field" id="f-metin" name="10 · Metin" rows="12" placeholder="Seçtiğin cümleyle başla…" required></textarea></div>
+            <p class="qerr" role="alert">Lütfen bir cümle seç ve metnini yaz.</p>
+          </div>
+        </fieldset>
+      </div>
+      <section class="ak-submit" aria-labelledby="ak-submit-title">
+        <div class="container">
+          <p class="ak-submit-title" id="ak-submit-title">Tohumu ekmeye hazır mısın?</p>
+          <p id="formMsg" class="ak-msg" role="alert" aria-live="polite" hidden></p>
+          <button id="submitBtn" type="submit" class="button ak-submit-btn"><span id="submitLabel">Başvuruyu Gönder</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="ak-privacy">Bilgilerin yalnızca başvurunu değerlendirmek için kullanılır.</p>
+        </div>
+      </section>
+    </form>
+
+    <div id="done" class="container ak-done" tabindex="-1" hidden>
+      <img src="assets/logo.jpeg" width="96" height="96" alt="Z Bakış logosu" loading="lazy" decoding="async">
+      <h2>Teşekkürler, <span id="doneName"></span>!</h2>
+      <p>Başvurun bize ulaştı. İlk tohumu ektin; en kısa sürede seninle iletişime geçeceğiz.</p>
+      <a href="index.html" class="button ak-done-link">Ana sayfaya dön</a>
+    </div>
+  </main>
+  <footer class="site-footer" aria-label="Site alt bilgisi">
+    <img class="sf-ribbons" src="assets/footer-kurdele.webp" srcset="assets/footer-kurdele.webp 1x, assets/footer-kurdele@2x.webp 2x" width="450" height="246" alt="" aria-hidden="true" loading="lazy" decoding="async">
+    <div class="container sf-inner">
+      <div class="sf-main">
+        <div class="sf-brand"><a class="sf-wordmark" href="index.html" aria-label="Z Bakış ana sayfa">Z Bakış.</a><p class="sf-slogan">Gençliğin sözü, geleceğin özü.</p><p>Sanatla düşünen, üreten ve paylaşan bağımsız bir topluluk.</p></div>
+        <nav class="sf-col" aria-labelledby="sf-explore"><h3 class="sf-heading" id="sf-explore">KEŞFET</h3><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="z-bakis-nedir.html">Z Bakış nedir?</a></li><li><a href="index.html#vizyon">Vizyon ve Değerler</a></li><li><a href="index.html#agac">Meyve ağacı</a></li></ul></nav>
+        <div class="sf-col"><h3 class="sf-heading">BİZİ TAKİP ET</h3><a class="sf-instagram" href="https://www.instagram.com/z.bakis_/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>Instagram</span><span class="visually-hidden"> (yeni sekmede açılır)</span></a><p class="sf-note">İlhamı paylaş, hikâyeye katıl.</p></div>
+      </div>
+      <div class="sf-bottom"><p>© <span id="year">2026</span> Z Bakış. Tüm hakları saklıdır.</p><p class="sf-motto">Kök sal. Dönüş. Meyve ver.</p></div>
+    </div>
+  </footer>
+</body>
+</html>
