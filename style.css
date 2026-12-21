@@ -544,3 +544,77 @@
 .vd-reveal .vd-path path.is-drawn{stroke-dashoffset:0;transition:stroke-dashoffset 650ms cubic-bezier(.45,0,.25,1)}
 .vd-reveal .vd-path path.no-anim{transition:none}
 @media(prefers-reduced-motion:reduce){.vd-reveal .vd-step,.vd-reveal .vd-path path{opacity:1;transform:none;stroke-dashoffset:0;transition:none}}
+
+/* Mobile homepage (phones only): announcement strip, ivory navbar, collage hero and the navy category strip.
+   Scoped to .page-home (index.html) so other pages and tablet/desktop layouts are untouched. */
+@media(max-width:600px){
+.page-home{--m-ivory:#f8f3ea;--m-paper:243,234,220;--m-sage:#7f8b5b}
+.page-home .topline{height:auto;min-height:34px;padding:8px 16px;justify-content:center;font-size:12px;line-height:1.3;letter-spacing:.14em;text-align:center;color:var(--m-ivory)}
+.page-home .header,.nav-overlay .page-home .header,.nav-overlay.nav-solid .page-home .header,.nav-overlay .page-home .header:has(.navigation.is-open){background-color:var(--m-ivory);border-bottom:1px solid #162d3614;box-shadow:none}
+.nav-overlay.nav-solid .page-home .header{box-shadow:0 6px 18px #162d3612}
+.page-home .header{--header-h:72px;height:72px;padding-inline:20px}
+.page-home .brand{font-size:29px;gap:10px}
+.page-home .brand img{width:44px;height:44px}
+.page-home .menu-toggle{width:48px;height:46px;gap:6px;background:var(--m-ivory);border:2px solid var(--ink);border-radius:9px}
+.page-home .menu-toggle span{width:24px;height:2.5px;background:var(--ink)}
+.page-home .menu-toggle[aria-expanded=true] span:first-child{transform:translateY(8.5px) rotate(45deg)}
+.page-home .menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-8.5px) rotate(-45deg)}
+.page-home .navigation{background:var(--m-ivory)}
+
+/* Hero: the portrait collage (hero-art.webp) is anchored bottom-right with the face beside the heading;
+   its top edge fades into the paper and an ivory wash keeps the text column readable. */
+.page-home .hero{display:block;margin-top:0;min-height:0;padding:clamp(34px,10vw,44px) 0 clamp(44px,13vw,56px);background:rgb(var(--m-paper));overflow:hidden}
+.page-home .hero:before{inset:auto -34vw 0 auto;width:120vw;aspect-ratio:1122/1402;background:url(assets/hero-art.webp) center/100% 100% no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 9%);mask-image:linear-gradient(180deg,transparent 0,#000 9%)}
+.page-home .hero:after{inset:0;height:auto;background:linear-gradient(90deg,rgb(var(--m-paper)) 0,rgb(var(--m-paper)) 38%,rgba(var(--m-paper),.84) 49%,rgba(var(--m-paper),0) 61%)}
+.page-home .hero-inner{width:calc(100% - 44px)}
+.page-home .hero-copy{max-width:none}
+.page-home .hero .eyebrow{display:block;font-size:11px;line-height:1.4;letter-spacing:.16em;margin-bottom:22px;color:var(--ink)}
+.page-home .hero .eyebrow:after{content:'';display:block;width:84px;height:2px;margin-top:14px;background:var(--m-sage)}
+.page-home h1{font-size:clamp(46px,13.4vw,56px);line-height:1.04;color:var(--ink)}
+.page-home h1 em{margin-top:2px}
+.page-home h1 em:after{display:none}
+.page-home .hero-description{max-width:min(12.6em,54vw);margin-top:20px;font-size:clamp(16px,4.3vw,18px)!important;line-height:1.45;color:var(--ink)}
+.page-home .hero-description br{display:none}
+.page-home .hero-actions{flex-direction:column;align-items:flex-start;gap:26px;margin-top:26px}
+.page-home .hero-actions .button{min-height:52px;padding:12px 24px;border-radius:9px;font-size:17px!important;line-height:1.2}
+.page-home .hero-actions .text-link{gap:12px;padding-block:6px;font-size:17px!important;line-height:1.3;color:var(--ink)}
+.page-home .hero-actions .text-link:after{width:100%;bottom:-4px;height:1.5px;background:var(--m-sage);opacity:1}
+.page-home .hero-actions .plus{font-size:22px}
+.page-home .hero-note{display:block;margin-top:30px}
+.page-home .hero-note p{font-size:16px;line-height:1.5;color:var(--ink)}
+
+/* Category strip: ivory serif labels with thin separators. One row where it fits, 2 + 2 below 385px. */
+.page-home .discipline-strip{padding:14px 0}
+.page-home .discipline-strip>div{gap:0;padding-inline:4px;justify-content:center}
+.page-home .discipline-strip span{flex:1 1 auto;text-align:center;padding-inline:6px;font-size:clamp(15px,3.85vw,17px);line-height:1.35;color:var(--m-ivory)}
+.page-home .discipline-strip span+span{border-left:1px solid #f8f3ea80}
+}
+@media(max-width:384px){
+.page-home .discipline-strip>div{display:grid;grid-template-columns:1fr 1fr;row-gap:8px}
+.page-home .discipline-strip span:nth-child(odd){border-left:0}
+}
+
+/* Mobile "Z Bakış nedir?" (phones only): compact quote band, "Neden Z Bakış?" and the three printed-symbol features.
+   Scoped to .page-nedir; the mobile symbols come from <picture> sources, so desktop/tablet keep their artwork. */
+@media(max-width:600px){
+.page-nedir{--m-sage:#7f8b5b}
+.page-nedir .np-split:has(+.np-band){padding-bottom:40px}
+.page-nedir .np-band{padding-block:28px 30px}
+.page-nedir .np-band p{font-size:clamp(34px,9.6vw,41px);line-height:1.12}
+.page-nedir .np-why{padding-block:36px 4px}
+.page-nedir .np-why .np-split-head{margin-bottom:0}
+.page-nedir .np-why h2{font-size:clamp(40px,11.6vw,48px);line-height:1.06}
+.page-nedir .np-why .np-sub{font-size:clamp(21px,6vw,25px);line-height:1.25;margin-top:6px}
+.page-nedir .np-why .np-split-head:after{content:'';display:block;width:84px;height:2px;margin:20px 0 22px;background:var(--m-sage)}
+.page-nedir .np-why .np-split-body{border-top:0;padding-top:0}
+.page-nedir .np-why .np-split-body p{font-size:16px;line-height:1.6;color:var(--ink);max-width:none}
+.page-nedir .np-why .np-split-body p+p{margin-top:14px}
+.page-nedir .np-pillars{padding-block:30px 56px}
+.page-nedir .np-pillars article,.page-nedir .np-pillars article:first-child{padding:26px 0;border-top:1px solid #9aa67f}
+.page-nedir .np-pillars article:first-child{border-top:0;padding-top:0}
+.page-nedir .np-pillars article:last-child{padding-bottom:0}
+.page-nedir .np-symbol{width:auto;height:72px;margin-bottom:16px}
+.page-nedir .np-symbol--uret{height:56px}
+.page-nedir .np-pillars h3{font-size:clamp(30px,8.6vw,36px);line-height:1.12;margin-bottom:10px}
+.page-nedir .np-pillars p{font-size:16px;line-height:1.6;color:var(--ink);max-width:none}
+}
