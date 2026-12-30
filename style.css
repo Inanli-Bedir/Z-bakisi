@@ -279,14 +279,14 @@
 .join-band{background:var(--clay);color:#f7f6f0;padding-block:clamp(64px,7vw,100px)}
 .join-band-inner{display:flex;align-items:flex-end;justify-content:space-between;gap:28px 56px;flex-wrap:wrap}
 .join-eyebrow{color:#f7f6f0;letter-spacing:.24em;margin-bottom:20px}
-.join-band h2{font-size:clamp(44px,5.6vw,84px);line-height:1.02;letter-spacing:-.04em;color:#f7f6f0}
+.join-band h2{font-size:clamp(44px,5vw,76px);line-height:1.06;letter-spacing:-.04em;color:#f7f6f0;text-wrap:balance}
 .join-band h2 em{color:#fbe6d4;font-weight:400}
 .join-cta{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding-bottom:8px}
 .join-cta p{font-style:italic;font-size:16px;color:rgba(247,246,240,.92)}
 .join-button{background:#f7f6f0;color:#162d36;border-color:#f7f6f0;font-size:16px;padding-inline:40px}
 .join-button:hover{background:#fff;border-color:#fff;color:#162d36}
 .join-band a:focus-visible{outline:3px solid #f7f6f0;outline-offset:3px}
-@media(max-width:640px){.join-band-inner{display:block}.join-cta{margin-top:26px}}
+@media(max-width:640px){.join-band-inner{display:block}.join-band h2{font-size:clamp(34px,10.6vw,44px)}.join-cta{margin-top:26px}}
 
 /* ===== Vizyon ve Değerler subpage (vizyon-ve-degerler.html) ===== */
 .vd{--vd-sage:#9aa588;--vd-sage-pale:#dbdfcd;background:var(--paper)}
